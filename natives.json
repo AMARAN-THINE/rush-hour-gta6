@@ -1,0 +1,232 @@
+{
+ "_about": "The few entries Rush Hour uses, from the GTA VI NativeDB table shipped with ViceHook (from ScriptHook VI's NativeDB), CC BY 4.0. Cut down, otherwise unchanged. Build 1.0.2.1.",
+ "natives": {
+  "DELETE_VEHICLE": {
+   "rva": "0x4A80530",
+   "id": "0x73B58F071DF56F62",
+   "args": 1,
+   "ret": null,
+   "params": [
+    "any"
+   ],
+   "namespace": "VEHICLE",
+   "confidence": "corroborated"
+  },
+  "DOES_ENTITY_EXIST": {
+   "rva": "0x3C07510",
+   "id": "0xD1F0E9882BD42914",
+   "args": 2,
+   "ret": "bool",
+   "params": [
+    "entity"
+   ],
+   "namespace": "ENTITY",
+   "confidence": "corroborated"
+  },
+  "GET_CLOSEST_VEHICLE_NODE_WITH_HEADING": {
+   "rva": "0x445DBE0",
+   "id": "0x34DBCCABDC3002B3",
+   "args": 7,
+   "ret": "bool",
+   "params": [
+    "vector3",
+    "any",
+    "any",
+    "int",
+    "float",
+    "bool"
+   ],
+   "namespace": "PATHFIND",
+   "confidence": "corroborated"
+  },
+  "GET_ENTITY_COORDS": {
+   "rva": "0x3C09D00",
+   "id": "0x6C660BB25792A0F9",
+   "args": 3,
+   "ret": "vector3",
+   "params": [
+    "entity",
+    "bool"
+   ],
+   "namespace": "ENTITY",
+   "confidence": "verified-medium"
+  },
+  "GET_ENTITY_SPEED": {
+   "rva": "0x3C0A900",
+   "id": "0x5ACC207E04945AEF",
+   "args": 2,
+   "ret": "float",
+   "params": [
+    "entity"
+   ],
+   "namespace": "ENTITY",
+   "confidence": "corroborated"
+  },
+  "GET_FRAME_TIME": {
+   "rva": "0x3E85740",
+   "id": "0xEB31C3C7A18DFDD6",
+   "args": 0,
+   "ret": "float",
+   "params": [],
+   "namespace": "MISC",
+   "confidence": "verified-high"
+  },
+  "GET_GAME_TIMER": {
+   "rva": "0x3E85810",
+   "id": "0x582C0998B0981713",
+   "args": 0,
+   "ret": "int",
+   "params": [],
+   "namespace": "MISC",
+   "confidence": "verified-high"
+  },
+  "GET_OFFSET_FROM_ENTITY_IN_WORLD_COORDS": {
+   "rva": "0x3C0BD10",
+   "id": "0x4F1ED7B7E7660CD7",
+   "args": 4,
+   "ret": "vector3",
+   "params": [
+    "entity",
+    "vector3"
+   ],
+   "namespace": "ENTITY",
+   "confidence": "verified-high"
+  },
+  "GET_PED_NEARBY_PEDS": {
+   "rva": "0x4BCB640",
+   "id": "0x8173B594DC070A03",
+   "args": 4,
+   "ret": null,
+   "params": [
+    "entity",
+    "any",
+    "int"
+   ],
+   "namespace": "PED",
+   "confidence": "corroborated"
+  },
+  "GET_VEHICLE_PED_IS_USING": {
+   "rva": "0x4BF5050",
+   "id": "0xE5D157829F6B52FE",
+   "args": 3,
+   "ret": "entity",
+   "params": [
+    "entity",
+    "bool"
+   ],
+   "namespace": "PED",
+   "confidence": "corroborated"
+  },
+  "IS_CONTROL_PRESSED": {
+   "rva": "0x4BCF600",
+   "id": "0x6A8DA5B50C5DE432",
+   "args": 2,
+   "ret": "bool",
+   "params": [
+    "int",
+    "uint"
+   ],
+   "namespace": "PAD",
+   "confidence": "verified-high"
+  },
+  "IS_ENTITY_DEAD": {
+   "rva": "0x3C0DDB0",
+   "id": "0x18AFB44582A4E077",
+   "args": 2,
+   "ret": "bool",
+   "params": [
+    "entity"
+   ],
+   "namespace": "ENTITY",
+   "confidence": "corroborated"
+  },
+  "PLAYER_PED_ID": {
+   "rva": "0x4504480",
+   "id": "0x6471F11FF69D8A77",
+   "args": 0,
+   "ret": "entity",
+   "params": [],
+   "namespace": "PLAYER",
+   "confidence": "verified-medium"
+  },
+  "SET_ENTITY_COORDS_NO_OFFSET": {
+   "rva": "0x3C136D0",
+   "id": "0x53E25C7ADC65CCAE",
+   "args": 8,
+   "ret": null,
+   "params": [
+    "entity",
+    "vector3",
+    "bool",
+    "bool",
+    "bool",
+    "float"
+   ],
+   "namespace": "ENTITY",
+   "confidence": "corroborated"
+  },
+  "SET_ENTITY_HEADING": {
+   "rva": "0x3C13B80",
+   "id": "0xBA3B9AE430D463F9",
+   "args": 3,
+   "ret": null,
+   "params": [
+    "entity",
+    "float"
+   ],
+   "namespace": "ENTITY",
+   "confidence": "corroborated"
+  },
+  "SET_VEHICLE_ENGINE_ON": {
+   "rva": "0x4A93160",
+   "id": "0x3465D18749B305EB",
+   "args": 5,
+   "ret": null,
+   "params": [
+    "entity",
+    "bool",
+    "bool",
+    "bool"
+   ],
+   "namespace": "VEHICLE",
+   "confidence": "corroborated"
+  },
+  "SET_VEHICLE_FORWARD_SPEED": {
+   "rva": "0x4A933C0",
+   "id": "0x60ED09180606D50B",
+   "args": 4,
+   "ret": null,
+   "params": [
+    "entity",
+    "float",
+    "bool"
+   ],
+   "namespace": "VEHICLE",
+   "confidence": "corroborated"
+  },
+  "VI_CREATE_VEHICLE_ASYNC": {
+   "rva": "0x4A80260",
+   "id": "0xE964952958DEF7B3",
+   "args": 14,
+   "ret": "any",
+   "params": [
+    "any",
+    "any",
+    "any",
+    "any",
+    "any",
+    "any",
+    "any",
+    "any",
+    "any",
+    "any",
+    "any",
+    "any",
+    "any",
+    "int"
+   ],
+   "namespace": "VEHICLE",
+   "confidence": "inferred-medium"
+  }
+ }
+}
