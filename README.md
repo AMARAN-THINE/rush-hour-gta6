@@ -2,7 +2,7 @@
 
 Berserk traffic for GTA VI story mode: driverless muscle cars and tow trucks launch at you along the nearest roads at 250 km/h. Cars that miss you or get stuck go back on a road for another run. Wrecks are cleared and replaced.
 
-Inspired by the classic GTA IV mod where every car accelerates out of control. Written from scratch, with no code or files from it.
+**Inspired by [Carmageddon for GTA IV](https://www.moddb.com/mods/gtaiv-carmageddon)**, the classic mod where every car accelerates out of control. If you've been looking for a Carmageddon-style mod for GTA 6, this is that idea, written from scratch with no code or files from the original.
 
 **Early version, Linux only.** It runs outside the game, reaches into the running process and needs root. It has had a few minutes of testing on one PC. A normal plugin version is planned.
 
@@ -38,4 +38,4 @@ cd rush-hour-gta6
 
 MIT. See [THIRD-PARTY.md](THIRD-PARTY.md) for the work it builds on.
 
-Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. No game files are included.
+Not affiliated with or endorsed by Rockstar Games, Take-Two Interactive, the GTA IV Carmageddon mod's author or the owners of the Carmageddon games. No game files are included.
